@@ -17,6 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "WealthWise - Financial Planning Made Simple",
   description: "Plan your investments, estimate returns, and achieve your financial goals.",
+  icons: {
+    icon: '/icon.png',
+  },
 };
 
 export default function RootLayout({
